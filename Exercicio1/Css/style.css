@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* Fundo animado roxo futurista */
+    background: linear-gradient(-45deg, #14001f, #2b0040, #3d0066, #1a002b);
+    background-size: 400% 400%;
+    animation: bgMove 10s ease infinite;
+}
+
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(18px);
+    border-radius: 20px;
+    padding: 35px;
+    width: 360px;
+    text-align: center;
+    color: #fff;
+
+    /* Neon forte */
+    box-shadow: 
+        0 0 15px #a020f0,
+        0 0 30px #8a2be2,
+        0 0 60px #6a0dad;
+
+    border: 1px solid rgba(160, 32, 240, 0.4);
+
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 
+        0 0 25px #da70d6,
+        0 0 50px #ba55d3,
+        0 0 80px #9400d3;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #da70d6;
+    text-shadow: 0 0 10px #da70d6;
+}
+
+p {
+    font-size: 18px;
+    margin: 12px 0;
+}
+
+.total {
+    margin-top: 20px;
+    font-size: 22px;
+    color: #e0b3ff;
+    font-weight: bold;
+    text-shadow: 0 0 10px #e0b3ff;
+}
+
+.btn-voltar {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 8px 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 0 10px #8a2be2;
+    transition: 0.3s;
+}
+
+.btn-voltar:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #da70d6;
+}

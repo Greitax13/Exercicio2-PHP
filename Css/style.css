@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(-45deg, #14001f, #2b0040, #3d0066, #1a002b);
+    background-size: 400% 400%;
+    animation: bg 10s ease infinite;
+}
+
+@keyframes bg {
+    0% {background-position: 0%}
+    50% {background-position: 100%}
+    100% {background-position: 0%}
+}
+
+.container {
+    text-align: center;
+    color: white;
+}
+
+h1 {
+    margin-bottom: 30px;
+    color: #da70d6;
+    text-shadow: 0 0 10px #da70d6;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(2, 180px);
+    gap: 20px;
+    justify-content: center;
+}
+
+.menu a {
+    display: block;
+    padding: 25px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 0 15px #8a2be2;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px #da70d6;
+}
+
+.menu span {
+    display: block;
+    font-size: 14px;
+    margin-top: 5px;
+    color: #ccc;
+}
